@@ -1,3 +1,4 @@
+
 # 🧠 Mini SRE Lab – AWS Monitoring & Reliability Project
 
 This project is a simple **Site Reliability Engineering (SRE) style lab** built on AWS.
@@ -32,3 +33,7 @@ User → EC2 (NGINX Web App)
       Prometheus (metrics)
            ↓
        Grafana (dashboard)
+
+# mini-sre-lab
+A mini SRE-style AWS project using Prometheus, Grafana, and Blackbox Exporter to monitor website availability and latency.
+
